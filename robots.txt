@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bestiptvuk.vercel.app/sitemap.xml
